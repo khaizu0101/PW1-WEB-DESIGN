@@ -1,0 +1,70 @@
+/* Tetapan Font & Latar Belakang */
+body {
+    background-color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.bg-light-gray {
+    background-color: #f1f3f5; /* Latar belakang kelabu di sekeliling borang */
+}
+
+/* Penyelarasan Layout Utama */
+.content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Gaya Kad Maklumat (Kiri) */
+.info-card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+.reminder-card {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    font-style: italic;
+}
+
+/* Gaya Kad Borang (Kanan) */
+.form-card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+/* Elemen Input & Borang */
+.form-label {
+    font-weight: 500;
+    color: #495057;
+}
+
+.form-control, .form-select {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 10px 15px;
+    font-size: 0.9rem;
+}
+
+.form-control::placeholder {
+    color: #adb5bd;
+    font-style: italic;
+}
+
+/* Saiz Font Tambahan */
+.x-small {
+    font-size: 0.75rem;
+}
+
+/* Penyelarasan Butang */
+.btn-dark {
+    background-color: #212529;
+    font-weight: 500;
+}
+
+.btn-outline-secondary {
+    font-weight: 500;
+}

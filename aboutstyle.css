@@ -1,0 +1,48 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Kotak Struktur Team - Memastikan border dan bayang muncul */
+.role-box {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6; /* Garisan kotak */
+    border-radius: 8px;
+    padding: 20px;
+    height: 100%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05); /* Bayang halus */
+    transition: transform 0.2s;
+}
+
+.role-box:hover {
+    transform: translateY(-5px); /* Kesan angkat apabila tetikus lalu */
+}
+
+/* Kotak Khas Pertanyaan */
+.contact-box {
+    border: 2px solid #212529;
+    background-color: #fdfdfd;
+}
+
+/* Nombor Indeks Bulat Hitam */
+.badge-index {
+    background-color: #212529;
+    color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+/* Saiz Tulisan Tambahan */
+.x-small {
+    font-size: 0.75rem;
+}
+
+.card-header {
+    border-bottom: 1px solid #f1f1f1;
+}
